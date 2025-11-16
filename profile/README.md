@@ -1,10 +1,6 @@
 # Dipankar Sarkar 🔬
 **AI Systems Researcher** | **Blockchain Architect** | **Author**
 
-Building trustworthy AI at the intersection of cryptography and distributed systems.
-
----
-
 ## The Mission
 I solve the trust problem in AI—creating systems that are **private**, **decentralized**, and **legally compliant**. From planet-scale knowledge retrieval to copyright-compliant generative AI, my work bridges theoretical innovation with production-ready solutions.
 
