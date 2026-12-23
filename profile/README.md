@@ -44,6 +44,16 @@ All research published openly—contribute, fork, or build upon
 
 ---
 
+## Pick a track
+
+New here? Pick a track, choose an issue and comment on it to claim it. [How to contribute](https://github.com/sarkar-dipankar/.github/blob/main/CONTRIBUTING.md).
+
+- **Benchmarks and evaluation** ([minimal-core-benchmark](https://github.com/sarkar-dipankar/minimal-core-benchmark)): [good first issues](https://github.com/search?q=repo%3Asarkar-dipankar%2Fminimal-core-benchmark+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+- **Privacy protocol: tests, CI and security docs** ([tessera](https://github.com/sarkar-dipankar/tessera)): [good first issues](https://github.com/search?q=repo%3Asarkar-dipankar%2Ftessera+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+- [Integrations: run the benchmark from evaluation frameworks](https://github.com/search?q=org%3Asarkar-dipankar+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues)
+
+---
+
 **Let's Build Together**  
 🌐 [dipankar.cc](https://www.dipankar.cc) | 📧 Open for technical collaboration & research partnerships
 
